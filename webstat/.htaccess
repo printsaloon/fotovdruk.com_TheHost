@@ -1,0 +1,7 @@
+AuthType Basic
+AuthName "/www/fotovdruk.com/webstat"
+AuthUserFile /var/www/fotobooks2/data/etc/38123940.passwd
+DirectoryIndex index.html
+<Limit GET POST>
+	require valid-user
+</Limit>
